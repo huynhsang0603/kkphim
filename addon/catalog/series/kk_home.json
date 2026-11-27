@@ -1,0 +1,196 @@
+{
+  "metas": [
+    {
+      "id": "kk_phong-sinh-thuy-khoi",
+      "type": "series",
+      "name": "Phong Sinh Thuỷ Khởi (Rising Turbulence)",
+      "poster": "https://phimimg.com/uploads/movies/20261127/phong-sinh-thuy-khoi-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20261127/phong-sinh-thuy-khoi-poster.webp",
+      "description": "Tập 6 • FHD • Vietsub"
+    },
+    {
+      "id": "kk_vu-trom-the-ky-2025",
+      "type": "movie",
+      "name": "Vụ Trộm Thế Kỷ (The Rules Of Art)",
+      "poster": "https://phimimg.com/uploads/movies/20261127/vu-trom-the-ky-2025-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20261127/vu-trom-the-ky-2025-poster.webp",
+      "description": "Full • FHD • Vietsub"
+    },
+    {
+      "id": "kk_dau-la-dai-luc-2-tuyet-the-duong-mon",
+      "type": "series",
+      "name": "Đấu La Đại Lục 2 (Tuyệt Thế Đường Môn) (Soul Land 2 (The Peerless Tang Clan))",
+      "poster": "https://phimimg.com/upload/vod/20240103-1/af2ae10bcb72617994f00dce440205dc.jpg",
+      "background": "https://phimimg.com/upload/vod/20240103-1/af2ae10bcb72617994f00dce440205dc.jpg",
+      "description": "Tập 181 • FDH • Vietsub"
+    },
+    {
+      "id": "kk_hoc-vien-cao-vo-dong-dai",
+      "type": "series",
+      "name": "Học Viện Cao Võ Đông Đại (Oriental Martial Academy)",
+      "poster": "https://phimimg.com/uploads/movies/20260718/hoc-vien-cao-vo-dong-dai-phan-1-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20260718/hoc-vien-cao-vo-dong-dai-phan-1-poster.webp",
+      "description": "Tập 20 • FHD • Vietsub"
+    },
+    {
+      "id": "kk_thuong-nguyen-do",
+      "type": "series",
+      "name": "Thương Nguyên Đồ (The Demon Hunter)",
+      "poster": "https://phimimg.com/upload/vod/20250530-1/435941e1bbd5462ab142b2d1d03b608e.jpg",
+      "background": "https://phimimg.com/upload/vod/20250530-1/435941e1bbd5462ab142b2d1d03b608e.jpg",
+      "description": "Tập 105 • FHD • Vietsub"
+    },
+    {
+      "id": "kk_thu-nu",
+      "type": "series",
+      "name": "Thứ Nữ (Daughter Of A Concubine)",
+      "poster": "https://phimimg.com/uploads/movies/20261125/thu-nu-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20261125/thu-nu-poster.webp",
+      "description": "Tập 10 • FHD • Vietsub"
+    },
+    {
+      "id": "kk_thap-van-cuong-hoa-nhap-mong-lai",
+      "type": "series",
+      "name": "Thập Vạn Cuồng Hoa Nhập Mộng Lai (Blossom in Darkness)",
+      "poster": "https://phimimg.com/uploads/movies/20261117/thap-van-cuong-hoa-nhap-mong-lai-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20261117/thap-van-cuong-hoa-nhap-mong-lai-poster.webp",
+      "description": "Tập 23 • FHD • Vietsub + Thuyết Minh"
+    },
+    {
+      "id": "kk_phuong-khoi-vi-nguyet",
+      "type": "series",
+      "name": "Phượng Khởi Vi Nguyệt (Phoenix Rising From The Faint Moon)",
+      "poster": "https://phimimg.com/uploads/movies/20261118/phuong-khoi-vi-nguyet-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20261118/phuong-khoi-vi-nguyet-poster.webp",
+      "description": "Tập 22 • FHD • Vietsub"
+    },
+    {
+      "id": "kk_phon-hoa-lui-tan-phan-2",
+      "type": "series",
+      "name": "Phồn Hoa Lụi Tàn (Phần 2) (The Glory Fades (Season 2))",
+      "poster": "https://phimimg.com/uploads/movies/20261120/phon-hoa-lui-tan-phan-2-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20261120/phon-hoa-lui-tan-phan-2-poster.webp",
+      "description": "Tập 18 • FHD • Vietsub"
+    },
+    {
+      "id": "kk_phi-vu-nghin-can",
+      "type": "series",
+      "name": "Phi Vụ Nghìn Cân (Hitpig!)",
+      "poster": "https://phimimg.com/upload/vod/20250420-1/7db950599256bf4dc80233da04d24a6b.jpg",
+      "background": "https://phimimg.com/upload/vod/20250420-1/7db950599256bf4dc80233da04d24a6b.jpg",
+      "description": "Full • FHD • Vietsub + Lồng Tiếng"
+    },
+    {
+      "id": "kk_phap-su-tu-linh-ta-chinh-la-thien-tai",
+      "type": "series",
+      "name": "Pháp Sư Tử Linh: Ta Chính Là Thiên Tai (Necromancer: King of the Scourge)",
+      "poster": "https://phimimg.com/uploads/movies/20260807/phap-su-tu-linh-ta-chinh-la-thien-tai-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20260807/phap-su-tu-linh-ta-chinh-la-thien-tai-poster.webp",
+      "description": "Tập 39 • FHD • Vietsub"
+    },
+    {
+      "id": "kk_phan-ung-tinh-yeu",
+      "type": "series",
+      "name": "Phản Ứng Tình Yêu (The Chemistry (Uncut Ver.))",
+      "poster": "https://phimimg.com/uploads/movies/20261101/phan-ung-tinh-yeu-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20261101/phan-ung-tinh-yeu-poster.webp",
+      "description": "Tập 5 • FHD • Vietsub"
+    },
+    {
+      "id": "kk_nhan-dien",
+      "type": "movie",
+      "name": "Nhân Diện (The Ugly)",
+      "poster": "https://phimimg.com/upload/vod/20251030-1/8054fab9c57958ab8911519d740650aa.jpg",
+      "background": "https://phimimg.com/upload/vod/20251030-1/8054fab9c57958ab8911519d740650aa.jpg",
+      "description": "Full • FHD • Vietsub"
+    },
+    {
+      "id": "kk_nha-ma-xo",
+      "type": "movie",
+      "name": "Nhà Ma Xó (The Haunted House)",
+      "poster": "https://phimimg.com/upload/vod/20260517-1/36b8ba62a91578879b6ee80f0cd8fa6f.jpg",
+      "background": "https://phimimg.com/upload/vod/20260517-1/36b8ba62a91578879b6ee80f0cd8fa6f.jpg",
+      "description": "Full • FHD • Vietsub"
+    },
+    {
+      "id": "kk_ngoc-nu-bao-thu",
+      "type": "series",
+      "name": "Ngọc Nữ Báo Thù (The Hidden Shadows)",
+      "poster": "https://phimimg.com/uploads/movies/20261110/ngoc-nu-bao-thu-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20261110/ngoc-nu-bao-thu-poster.webp",
+      "description": "Tập 10 • FHD • Vietsub + Thuyết Minh"
+    },
+    {
+      "id": "kk_linh-canh-hanh-gia-ngoai-truyen",
+      "type": "series",
+      "name": "Linh Cảnh Hành Giả: Ngoại Truyện (Spiritual Realm Walker: Side Story)",
+      "poster": "https://phimimg.com/uploads/movies/20260904/linh-canh-hanh-gia-ngoai-truyen-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20260904/linh-canh-hanh-gia-ngoai-truyen-poster.webp",
+      "description": "Tập 20 • FHD • Vietsub"
+    },
+    {
+      "id": "kk_lan-ranh-mau",
+      "type": "series",
+      "name": "Lằn Ranh Máu (Blood Line)",
+      "poster": "https://phimimg.com/uploads/movies/20261106/lan-ranh-mau-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20261106/lan-ranh-mau-poster.webp",
+      "description": "Hoàn Tất (10/10) • FHD • Vietsub"
+    },
+    {
+      "id": "kk_lan-lon-ngay-tan-the-mot-minh-thanh-tien",
+      "type": "series",
+      "name": "Lăn Lộn Ngày Tận Thế, Một Mình Thành Tiên (A New Way For Sanctification)",
+      "poster": "https://phimimg.com/uploads/movies/20261118/lan-lon-ngay-tan-the-mot-minh-thanh-tien-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20261118/lan-lon-ngay-tan-the-mot-minh-thanh-tien-poster.webp",
+      "description": "Tập 6 • FHD • Vietsub"
+    },
+    {
+      "id": "kk_dich-vu-chia-tay-thue",
+      "type": "series",
+      "name": "Dịch Vụ Chia Tay Thuê (Love on Hire (Uncut Ver.))",
+      "poster": "https://phimimg.com/uploads/movies/20261023/dich-vu-chia-tay-thue-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20261023/dich-vu-chia-tay-thue-poster.webp",
+      "description": "Tập 7 • FHD • Vietsub"
+    },
+    {
+      "id": "kk_cau-chuyen-khong-ai-biet",
+      "type": "series",
+      "name": "Câu Chuyện Không Ai Biết (The Story Untold)",
+      "poster": "https://phimimg.com/uploads/movies/20261126/cau-chuyen-khong-ai-biet-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20261126/cau-chuyen-khong-ai-biet-poster.webp",
+      "description": "Tập 5 • FHD • Vietsub + Thuyết Minh"
+    },
+    {
+      "id": "kk_borderlands-tro-lai-pandora",
+      "type": "movie",
+      "name": "Borderlands: Trở Lại Pandora (Borderlands)",
+      "poster": "https://phimimg.com/uploads/movies/20261127/borderlands-tro-lai-pandora-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20261127/borderlands-tro-lai-pandora-poster.webp",
+      "description": "Full • FHD • Vietsub"
+    },
+    {
+      "id": "kk_toos-vu-bat-coc-van-der-valk",
+      "type": "series",
+      "name": "Toos Vụ Bắt Cóc Van der Valk (Toos: The Van der Valk Kidnapping)",
+      "poster": "https://phimimg.com/uploads/movies/20261127/toos-vu-bat-coc-van-der-valk-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20261127/toos-vu-bat-coc-van-der-valk-poster.webp",
+      "description": "Hoàn Tất (6/6) • FHD • Vietsub"
+    },
+    {
+      "id": "kk_tien-tuyen-phong-cap-cuu",
+      "type": "series",
+      "name": "Tiền Tuyến Phòng Cấp Cứu (Always On Call)",
+      "poster": "https://phimimg.com/uploads/movies/20261127/tien-tuyen-phong-cap-cuu-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20261127/tien-tuyen-phong-cap-cuu-poster.webp",
+      "description": "Hoàn Tất (7/7) • FHD • Vietsub"
+    },
+    {
+      "id": "kk_nhung-quy-ba-tho-san-phan-2",
+      "type": "series",
+      "name": "Những Quý Bà Thợ Săn (Phần 2) (The Hunting Wives (Season 2))",
+      "poster": "https://phimimg.com/uploads/movies/20261127/nhung-quy-ba-tho-san-phan-2-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20261127/nhung-quy-ba-tho-san-phan-2-poster.webp",
+      "description": "Hoàn Tất (8/8) • FHD • Vietsub"
+    }
+  ]
+}

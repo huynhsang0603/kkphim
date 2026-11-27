@@ -1,0 +1,244 @@
+{
+  "metas": [
+    {
+      "id": "kk_phong-sinh-thuy-khoi",
+      "type": "series",
+      "name": "Phong Sinh Thuỷ Khởi (Rising Turbulence)",
+      "poster": "https://phimimg.com/uploads/movies/20261127/phong-sinh-thuy-khoi-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20261127/phong-sinh-thuy-khoi-thumb.webp",
+      "description": "Tập 6 • FHD • Vietsub"
+    },
+    {
+      "id": "kk_hoc-vien-cao-vo-dong-dai",
+      "type": "series",
+      "name": "Học Viện Cao Võ Đông Đại (Oriental Martial Academy)",
+      "poster": "https://phimimg.com/uploads/movies/20260718/hoc-vien-cao-vo-dong-dai-phan-1-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20260718/hoc-vien-cao-vo-dong-dai-phan-1-thumb.webp",
+      "description": "Tập 20 • FHD • Vietsub"
+    },
+    {
+      "id": "kk_thu-nu",
+      "type": "series",
+      "name": "Thứ Nữ (Daughter Of A Concubine)",
+      "poster": "https://phimimg.com/uploads/movies/20261125/thu-nu-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20261125/thu-nu-thumb.webp",
+      "description": "Tập 10 • FHD • Vietsub"
+    },
+    {
+      "id": "kk_thap-van-cuong-hoa-nhap-mong-lai",
+      "type": "series",
+      "name": "Thập Vạn Cuồng Hoa Nhập Mộng Lai (Blossom in Darkness)",
+      "poster": "https://phimimg.com/uploads/movies/20261117/thap-van-cuong-hoa-nhap-mong-lai-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20261117/thap-van-cuong-hoa-nhap-mong-lai-thumb.webp",
+      "description": "Tập 23 • FHD • Vietsub + Thuyết Minh"
+    },
+    {
+      "id": "kk_phuong-khoi-vi-nguyet",
+      "type": "series",
+      "name": "Phượng Khởi Vi Nguyệt (Phoenix Rising From The Faint Moon)",
+      "poster": "https://phimimg.com/uploads/movies/20261118/phuong-khoi-vi-nguyet-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20261118/phuong-khoi-vi-nguyet-thumb.webp",
+      "description": "Tập 22 • FHD • Vietsub"
+    },
+    {
+      "id": "kk_phon-hoa-lui-tan-phan-2",
+      "type": "series",
+      "name": "Phồn Hoa Lụi Tàn (Phần 2) (The Glory Fades (Season 2))",
+      "poster": "https://phimimg.com/uploads/movies/20261120/phon-hoa-lui-tan-phan-2-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20261120/phon-hoa-lui-tan-phan-2-thumb.webp",
+      "description": "Tập 18 • FHD • Vietsub"
+    },
+    {
+      "id": "kk_phap-su-tu-linh-ta-chinh-la-thien-tai",
+      "type": "series",
+      "name": "Pháp Sư Tử Linh: Ta Chính Là Thiên Tai (Necromancer: King of the Scourge)",
+      "poster": "https://phimimg.com/uploads/movies/20260807/phap-su-tu-linh-ta-chinh-la-thien-tai-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20260807/phap-su-tu-linh-ta-chinh-la-thien-tai-thumb.webp",
+      "description": "Tập 39 • FHD • Vietsub"
+    },
+    {
+      "id": "kk_phan-ung-tinh-yeu",
+      "type": "series",
+      "name": "Phản Ứng Tình Yêu (The Chemistry (Uncut Ver.))",
+      "poster": "https://phimimg.com/uploads/movies/20261101/phan-ung-tinh-yeu-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20261101/phan-ung-tinh-yeu-thumb.webp",
+      "description": "Tập 5 • FHD • Vietsub"
+    },
+    {
+      "id": "kk_ngoc-nu-bao-thu",
+      "type": "series",
+      "name": "Ngọc Nữ Báo Thù (The Hidden Shadows)",
+      "poster": "https://phimimg.com/uploads/movies/20261110/ngoc-nu-bao-thu-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20261110/ngoc-nu-bao-thu-thumb.webp",
+      "description": "Tập 10 • FHD • Vietsub + Thuyết Minh"
+    },
+    {
+      "id": "kk_linh-canh-hanh-gia-ngoai-truyen",
+      "type": "series",
+      "name": "Linh Cảnh Hành Giả: Ngoại Truyện (Spiritual Realm Walker: Side Story)",
+      "poster": "https://phimimg.com/uploads/movies/20260904/linh-canh-hanh-gia-ngoai-truyen-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20260904/linh-canh-hanh-gia-ngoai-truyen-thumb.webp",
+      "description": "Tập 20 • FHD • Vietsub"
+    },
+    {
+      "id": "kk_lan-ranh-mau",
+      "type": "series",
+      "name": "Lằn Ranh Máu (Blood Line)",
+      "poster": "https://phimimg.com/uploads/movies/20261106/lan-ranh-mau-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20261106/lan-ranh-mau-poster.webp",
+      "description": "Hoàn Tất (10/10) • FHD • Vietsub"
+    },
+    {
+      "id": "kk_lan-lon-ngay-tan-the-mot-minh-thanh-tien",
+      "type": "series",
+      "name": "Lăn Lộn Ngày Tận Thế, Một Mình Thành Tiên (A New Way For Sanctification)",
+      "poster": "https://phimimg.com/uploads/movies/20261118/lan-lon-ngay-tan-the-mot-minh-thanh-tien-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20261118/lan-lon-ngay-tan-the-mot-minh-thanh-tien-thumb.webp",
+      "description": "Tập 6 • FHD • Vietsub"
+    },
+    {
+      "id": "kk_dich-vu-chia-tay-thue",
+      "type": "series",
+      "name": "Dịch Vụ Chia Tay Thuê (Love on Hire (Uncut Ver.))",
+      "poster": "https://phimimg.com/uploads/movies/20261023/dich-vu-chia-tay-thue-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20261023/dich-vu-chia-tay-thue-thumb.webp",
+      "description": "Tập 7 • FHD • Vietsub"
+    },
+    {
+      "id": "kk_cau-chuyen-khong-ai-biet",
+      "type": "series",
+      "name": "Câu Chuyện Không Ai Biết (The Story Untold)",
+      "poster": "https://phimimg.com/uploads/movies/20261126/cau-chuyen-khong-ai-biet-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20261126/cau-chuyen-khong-ai-biet-thumb.webp",
+      "description": "Tập 5 • FHD • Vietsub + Thuyết Minh"
+    },
+    {
+      "id": "kk_toos-vu-bat-coc-van-der-valk",
+      "type": "series",
+      "name": "Toos Vụ Bắt Cóc Van der Valk (Toos: The Van der Valk Kidnapping)",
+      "poster": "https://phimimg.com/uploads/movies/20261127/toos-vu-bat-coc-van-der-valk-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20261127/toos-vu-bat-coc-van-der-valk-thumb.webp",
+      "description": "Hoàn Tất (6/6) • FHD • Vietsub"
+    },
+    {
+      "id": "kk_tien-tuyen-phong-cap-cuu",
+      "type": "series",
+      "name": "Tiền Tuyến Phòng Cấp Cứu (Always On Call)",
+      "poster": "https://phimimg.com/uploads/movies/20261127/tien-tuyen-phong-cap-cuu-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20261127/tien-tuyen-phong-cap-cuu-thumb.webp",
+      "description": "Hoàn Tất (7/7) • FHD • Vietsub"
+    },
+    {
+      "id": "kk_nhung-quy-ba-tho-san-phan-2",
+      "type": "series",
+      "name": "Những Quý Bà Thợ Săn (Phần 2) (The Hunting Wives (Season 2))",
+      "poster": "https://phimimg.com/uploads/movies/20261127/nhung-quy-ba-tho-san-phan-2-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20261127/nhung-quy-ba-tho-san-phan-2-thumb.webp",
+      "description": "Hoàn Tất (8/8) • FHD • Vietsub"
+    },
+    {
+      "id": "kk_dem-ngay-tho",
+      "type": "series",
+      "name": "Đêm Ngây Thơ (Fool Night)",
+      "poster": "https://phimimg.com/uploads/movies/20261127/dem-ngay-tho-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20261127/dem-ngay-tho-thumb.webp",
+      "description": "Hoàn Tất (12/12) • FHD • Vietsub"
+    },
+    {
+      "id": "kk_yeu-mot-ke-ngoc",
+      "type": "series",
+      "name": "Yêu Một Kẻ Ngốc (Fool in Love)",
+      "poster": "https://phimimg.com/uploads/movies/20261010/yeu-mot-ke-ngoc-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20261010/yeu-mot-ke-ngoc-thumb.webp",
+      "description": "Tập 14 • FHD • Vietsub"
+    },
+    {
+      "id": "kk_xom-nho",
+      "type": "series",
+      "name": "Xóm Nhỏ (Hamlet)",
+      "poster": "https://phimimg.com/uploads/movies/20261022/xom-nho-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20261022/xom-nho-thumb.webp",
+      "description": "Tập 24 • FHD • Vietsub"
+    },
+    {
+      "id": "kk_phap-su-bang-kiem-phap-su-bang-kiem-se-thong-tri-the-gioi-phan-2",
+      "type": "series",
+      "name": "Pháp Sư Băng Kiếm / Pháp Sư Băng Kiếm Sẽ Thống Trị Thế Giới (Phần 2) (The Iceblade Sorcerer Shall Rule The World (Season 2))",
+      "poster": "https://phimimg.com/uploads/movies/20261009/phap-su-bang-kiem-phap-su-bang-kiem-se-thong-tri-the-gioi-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20261009/phap-su-bang-kiem-phap-su-bang-kiem-se-thong-tri-the-gioi-thumb.webp",
+      "description": "Tập 8 • FHD • Vietsub"
+    },
+    {
+      "id": "kk_trong-giap-hiep-si-chuyen-sinh-bi-luu-day-tro-nen-vo-dich-nho-kien-thuc-ve-game",
+      "type": "series",
+      "name": "Trọng Giáp Hiệp Sĩ Chuyển Sinh Bị Lưu Đày Trở Nên Vô Địch Nhờ Kiến Thức Về Game (The Exiled Heavy Knight Knows How To Game The System)",
+      "poster": "https://phimimg.com/upload/vod/20260704-1/4b4d7d08fc0707be4fe3940998383a8f.jpg",
+      "background": "https://phimimg.com/upload/vod/20260704-1/732482354bbfaf0663881f84392f73df.jpg",
+      "description": "Tập 22 • FHD • Vietsub"
+    },
+    {
+      "id": "kk_sat-nhan-tham-lang",
+      "type": "series",
+      "name": "Sát Nhân Thầm Lặng (The Silent Killer)",
+      "poster": "https://phimimg.com/uploads/movies/20261105/sat-nhan-tham-lang-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20261105/sat-nhan-tham-lang-poster.webp",
+      "description": "Hoàn Tất (8/8) • FHD • Vietsub"
+    },
+    {
+      "id": "kk_luong-kinh-thap-ngu-nhat",
+      "type": "series",
+      "name": "Lưỡng Kinh Thập Ngũ Nhật (River Of No Return)",
+      "poster": "https://phimimg.com/uploads/movies/20261121/luong-kinh-thap-ngu-nhat-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20261121/luong-kinh-thap-ngu-nhat-thumb.webp",
+      "description": "Tập 16 • FHD • Vietsub + Thuyết Minh"
+    },
+    {
+      "id": "kk_huong-tinh-mien-que",
+      "type": "series",
+      "name": "Hương Tình Miền Quê (The Cupid Buffalo)",
+      "poster": "https://phimimg.com/uploads/movies/20261023/huong-tinh-mien-que-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20261106/huong-tinh-mien-que-thumb.webp",
+      "description": "Tập 21 • FHD • Vietsub"
+    },
+    {
+      "id": "kk_doi-bong-nu-lang-xuan",
+      "type": "series",
+      "name": "Đội Bóng Nữ Làng Xuân (Spring Village Women's Football Team)",
+      "poster": "https://phimimg.com/uploads/movies/20260905/doi-bong-nu-lang-xuan-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20260905/doi-bong-nu-lang-xuan-thumb.webp",
+      "description": "Hoàn Tất (24/24) • FHD • Vietsub"
+    },
+    {
+      "id": "kk_dragon-ball-super-beerus",
+      "type": "series",
+      "name": "Dragon Ball Super: Beerus (Dragon Ball Super: Beerus)",
+      "poster": "https://phimimg.com/uploads/movies/20261012/dragon-ball-super-beerus-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20261012/dragon-ball-super-beerus-thumb.webp",
+      "description": "Tập 7 • FHD • Vietsub"
+    },
+    {
+      "id": "kk_chien-binh-ngoai-hoi-kurumi-chan",
+      "type": "series",
+      "name": "Chiến Binh Ngoại Hối Kurumi-Chan (FX Fighter Kurumi-chan)",
+      "poster": "https://phimimg.com/uploads/movies/20261002/chien-binh-ngoai-hoi-kurumi-chan-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20261002/chien-binh-ngoai-hoi-kurumi-chan-thumb.webp",
+      "description": "Tập 9 • FHD • Vietsub"
+    },
+    {
+      "id": "kk_buc-tuong-bang-phan-2",
+      "type": "series",
+      "name": "Bức Tường Băng (Phần 2) (The Ramparts Of Ice (Season 2))",
+      "poster": "https://phimimg.com/uploads/movies/20261002/buc-tuong-bang-phan-2-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20261002/buc-tuong-bang-phan-2-thumb.webp",
+      "description": "Tập 9 • FHD • Vietsub"
+    },
+    {
+      "id": "kk_bao-ve-dat-me",
+      "type": "series",
+      "name": "Bảo Vệ Đất Mẹ (Motherland)",
+      "poster": "https://phimimg.com/uploads/movies/20261023/bao-ve-dat-me-poster.webp",
+      "background": "https://phimimg.com/uploads/movies/20261023/bao-ve-dat-me-thumb.webp",
+      "description": "Tập 11 • FHD • Vietsub"
+    }
+  ]
+}
